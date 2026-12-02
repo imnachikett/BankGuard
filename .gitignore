@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build files
+bin/
+obj/
+publish/
+
+# React
+node_modules/
+dist/
+.vite/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive files
+secrets.json
+*.pfx
+*.pem
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

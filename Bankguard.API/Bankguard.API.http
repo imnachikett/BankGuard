@@ -1,0 +1,6 @@
+@Bankguard.API_HostAddress = http://localhost:5233
+
+GET {{Bankguard.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
